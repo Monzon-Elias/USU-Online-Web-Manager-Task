@@ -1,0 +1,1874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>100% Online Degrees &amp; Courses | USU Online | Utah State University</title>
+  <meta name="description" content="USU Online offers affordable, flexible, nationally ranked online degrees. 70+ programs, 600+ courses. Request information or explore programs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* USU Brand - https://www.usu.edu/brand/standards/web/web-color-palette */
+      --aggie-blue: #0F2439;
+      --white: #FFFFFF;
+      --blue: #384660;
+      --gray: #CED4DA;
+      --blue-light: #E1EAF9;
+      --blue-dark: #2F3A50;
+      --blue-darker: #252F40;
+      --bright-light: #4494DA;
+      --green-light: #7D9C3A;
+      --gray-lighter: #E9ECEF;
+      --gray-light: #DEE2E6;
+      --gray-dark: #838898;
+      --gray-darker: #495057;
+      --black: #1E252B;
+      --black-light: #343A40;
+      --success-blue: #2563eb;
+      --success-blue-dark: #1d4ed8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 1rem;
+      line-height: 1.5;
+      color: var(--black);
+      background: var(--white);
+    }
+
+    a {
+      color: var(--bright-light);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--bright-light);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -3rem;
+      left: 1rem;
+      padding: 0.5rem 1rem;
+      background: var(--bright-light);
+      color: var(--white);
+      font-weight: 600;
+      z-index: 200;
+      border-radius: 4px;
+      transition: top 0.2s;
+    }
+    .skip-link:focus {
+      top: 1rem;
+      outline: 2px solid var(--white);
+      outline-offset: 2px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      border: 0;
+    }
+
+    /* ========== HEADER (estilo ADVS) ========== */
+    .header {
+      background: var(--aggie-blue);
+      color: var(--white);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    /* Top utility bar: Quick Links, MyUSU, Search */
+    .header-top {
+      background: var(--blue-darker);
+      padding: 0.35rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 1rem;
+      font-size: 0.85rem;
+    }
+    .header-top a {
+      color: rgba(255,255,255,0.9);
+    }
+    .header-top a:hover {
+      color: var(--white);
+      text-decoration: none;
+    }
+    .header-main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    /* Logo block: Utah State University + USU Online */
+    .header-logo-block {
+      padding: 0.75rem 0 0.5rem;
+      border-bottom: 1px solid rgba(255,255,255,0.15);
+    }
+    .logo-usu {
+      font-size: 0.8rem;
+      opacity: 0.9;
+      margin-bottom: 0.15rem;
+    }
+    .logo-usu a { color: var(--white); }
+    .logo-usu a:hover { text-decoration: none; }
+    .logo-unit {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: var(--white);
+    }
+    .logo:hover { color: var(--white); text-decoration: none; }
+    .logo-mark {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+      display: block;
+      flex-shrink: 0;
+    }
+    /* Main nav with dropdowns */
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 48px;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      flex-wrap: wrap;
+    }
+    .nav > a, .nav .nav-item {
+      color: var(--white);
+      padding: 0.6rem 0.85rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    .nav > a:hover, .nav .nav-item:hover {
+      background: rgba(255,255,255,0.1);
+      text-decoration: none;
+    }
+    .nav .nav-item {
+      position: relative;
+      cursor: pointer;
+      border: none;
+      background: none;
+      font-family: inherit;
+    }
+    .nav .nav-item::after {
+      content: ' ▾';
+      font-size: 0.7em;
+      opacity: 0.8;
+    }
+    .nav-dropdown {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 220px;
+      background: var(--white);
+      color: var(--black);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+      border-radius: 0 0 6px 6px;
+      padding: 0.5rem 0;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-4px);
+      transition: opacity 0.2s, visibility 0.2s, transform 0.2s;
+      z-index: 50;
+    }
+    .nav-item:hover .nav-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    .nav-dropdown a {
+      display: block;
+      padding: 0.5rem 1rem;
+      color: var(--blue);
+      font-size: 0.9rem;
+    }
+    .nav-dropdown a:hover {
+      background: var(--blue-light);
+      text-decoration: none;
+    }
+    .nav .cta-nav {
+      background: var(--success-blue);
+      color: var(--white) !important;
+      margin-left: 0.5rem;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .nav .cta-nav:hover {
+      background: var(--success-blue-dark);
+      text-decoration: none;
+    }
+    .nav .cta-nav.cta-nav-hidden {
+      display: none;
+    }
+
+    /* Mobile: hamburger + collapsible nav */
+    .nav-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.4);
+      border-radius: 4px;
+      color: var(--white);
+      font-size: 1.25rem;
+      cursor: pointer;
+    }
+    @media (max-width: 900px) {
+      .nav-toggle { display: flex; }
+      .nav-wrap { position: relative; }
+      .nav-wrap .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--aggie-blue);
+        flex-direction: column;
+        padding: 1rem 0;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+      }
+      .nav-wrap .nav.is-open { display: flex; }
+      .nav .nav-item .nav-dropdown {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        background: var(--blue-darker);
+        margin: 0.25rem 0 0 1rem;
+        box-shadow: none;
+      }
+      .nav .nav-item::after { content: ''; }
+      .nav .cta-nav { margin-left: 0; margin-top: 0.5rem; }
+    }
+
+    /* ========== HERO CAROUSEL (3 fotos como página original) ========== */
+    .hero {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+      height: 80vh;
+      min-height: 320px;
+      max-height: 900px;
+      color: var(--white);
+      padding: 0;
+      text-align: center;
+      overflow: hidden;
+    }
+    .hero-carousel {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, var(--blue-dark) 0%, var(--aggie-blue) 100%);
+    }
+    .hero-carousel-track {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      transition: opacity 0.6s ease;
+      pointer-events: none;
+    }
+    .hero-slide.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .hero-slide img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      opacity: 0.35;
+    }
+    .hero-carousel-nav {
+      position: absolute;
+      bottom: 1.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      display: flex;
+      gap: 0.5rem;
+    }
+    .hero-carousel-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.5);
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .hero-carousel-dot:hover,
+    .hero-carousel-dot.active {
+      background: var(--white);
+    }
+    .hero-carousel-prev,
+    .hero-carousel-next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 2;
+      width: 48px;
+      height: 48px;
+      border: none;
+      background: rgba(0,0,0,0.35);
+      color: var(--white);
+      font-size: 1.5rem;
+      cursor: pointer;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+    }
+    .hero-carousel-prev { left: 1rem; }
+    .hero-carousel-next { right: 1rem; }
+    .hero-carousel-prev:hover,
+    .hero-carousel-next:hover {
+      background: rgba(0,0,0,0.55);
+    }
+    @media (max-width: 768px) {
+      .hero {
+        height: 50vh;
+        min-height: 260px;
+        max-height: 70vh;
+      }
+      .hero-carousel-prev,
+      .hero-carousel-next {
+        width: 40px;
+        height: 40px;
+        font-size: 1.25rem;
+      }
+      .hero-carousel-prev { left: 0.5rem; }
+      .hero-carousel-next { right: 0.5rem; }
+      .hero-carousel-nav {
+        bottom: 1rem;
+      }
+      .hero-carousel-dot {
+        width: 8px;
+        height: 8px;
+      }
+    }
+    @media (max-width: 480px) {
+      .hero {
+        height: 42vh;
+        min-height: 220px;
+        max-height: 55vh;
+      }
+      .hero-carousel-prev,
+      .hero-carousel-next {
+        width: 36px;
+        height: 36px;
+        font-size: 1.1rem;
+      }
+      .hero-carousel-prev { left: 0.35rem; }
+      .hero-carousel-next { right: 0.35rem; }
+      .hero-carousel-nav {
+        bottom: 0.75rem;
+      }
+    }
+
+    /* Segunda sección: prominente, título grande + bloques de estadísticas (como referencia) */
+    .intro-section {
+      background: var(--white);
+      color: var(--black);
+      padding: 4.5rem 1.5rem 4rem;
+      text-align: center;
+      margin: 0;
+      max-width: none;
+    }
+    .intro-section .intro-inner {
+      max-width: 1000px;
+      margin: 0 auto 3rem;
+    }
+    .intro-section h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: var(--aggie-blue);
+    }
+    .intro-section .tagline {
+      font-size: 1.25rem;
+      color: var(--gray-darker);
+      margin-bottom: 3rem;
+      line-height: 1.6;
+    }
+    .intro-section .intro-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      max-width: 1100px;
+      margin: 0 auto 3rem;
+      text-align: center;
+    }
+    .intro-stat-block {
+      padding: 2rem 1.25rem;
+      background: var(--gray-lighter);
+      border-radius: 12px;
+      position: relative;
+    }
+    .intro-stat-block .stat-icon {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 1.25rem;
+      background: var(--bright-light);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+    .intro-stat-block .stat-number {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      color: var(--bright-light);
+      line-height: 1.1;
+      margin-bottom: 0.25rem;
+    }
+    .intro-stat-block .stat-label {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--black);
+      line-height: 1.2;
+      margin-bottom: 0.35rem;
+    }
+    .intro-stat-block .stat-detail {
+      font-size: 0.95rem;
+      color: var(--gray-darker);
+      margin-bottom: 1rem;
+      line-height: 1.4;
+    }
+    .intro-stat-block .stat-source {
+      font-size: 0.8rem;
+      color: var(--gray-dark);
+      font-style: italic;
+    }
+    @media (max-width: 768px) {
+      .intro-section .intro-stats {
+        grid-template-columns: 1fr;
+      }
+    }
+    .intro-section .buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 3rem;
+    }
+    .intro-section .buttons .btn-secondary {
+      background: var(--white);
+      color: var(--aggie-blue);
+      border: 2px solid var(--aggie-blue);
+    }
+    .intro-section .buttons .btn-secondary:hover {
+      background: var(--blue-light);
+    }
+    .intro-tuition {
+      margin-top: 3rem;
+      padding-top: 3rem;
+      border-top: 1px solid var(--gray-light);
+    }
+    .intro-tuition .intro-inner {
+      max-width: 1000px;
+      margin: 0 auto 3rem;
+    }
+    .intro-tuition h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: var(--aggie-blue);
+      text-align: center;
+    }
+    .intro-tuition .tagline {
+      font-size: 1.25rem;
+      color: var(--gray-darker);
+      margin-bottom: 0;
+      line-height: 1.6;
+      text-align: center;
+    }
+    .intro-tuition .intro-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      max-width: 1100px;
+      margin: 0 auto 3rem;
+      text-align: center;
+    }
+    .intro-tuition .buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 0;
+    }
+    @media (max-width: 768px) {
+      .intro-tuition .intro-stats {
+        grid-template-columns: 1fr;
+      }
+      .intro-tuition {
+        margin-top: 2.5rem;
+        padding-top: 2.5rem;
+      }
+    }
+    /* ========== SECCIÓN 3: Destacados USU (fondo campus) ========== */
+    .highlights-section {
+      position: relative;
+      padding: 4.5rem 1.5rem 4.5rem;
+      margin: 0;
+      max-width: none;
+      background: url(https://cehs.usu.edu/aggieselevated/images/23_SA_CCE-Awards_UST.jpg) center / cover no-repeat;
+    }
+    .highlights-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.55) 100%);
+      pointer-events: none;
+    }
+    .highlights-section .highlights-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .highlights-section .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      text-align: center;
+      margin-bottom: 0.75rem;
+      color: var(--white);
+      text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    }
+    .highlights-section .section-subtitle {
+      text-align: center;
+      margin-bottom: 3rem;
+      max-width: 640px;
+      margin-left: auto;
+      margin-right: auto;
+      color: rgba(255,255,255,0.95);
+      text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+    }
+    .highlights-cards {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1.5rem;
+    }
+    .highlights-card {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      cursor: pointer;
+    }
+    .highlights-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 12px;
+      pointer-events: none;
+    }
+    .highlights-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+    }
+    .highlights-card .card-img-wrap,
+    .highlights-card .card-body {
+      position: relative;
+      z-index: 1;
+    }
+    .highlights-card .card-img-wrap {
+      aspect-ratio: 1;
+      overflow: hidden;
+    }
+    .highlights-card .card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+    .highlights-card:hover .card-img-wrap img {
+      transform: scale(1.08);
+    }
+    .highlights-card .card-body {
+      padding: 1.5rem;
+    }
+    .highlights-card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--aggie-blue);
+      line-height: 1.3;
+    }
+    .highlights-card p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--gray-darker);
+      line-height: 1.5;
+    }
+    @media (max-width: 1100px) {
+      .highlights-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 500px) {
+      .highlights-cards {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ========== SECTION IMAGE + TEXT (estilo ADVS) ========== */
+    .section-with-img {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+    .section-with-img.reverse { direction: rtl; }
+    .section-with-img.reverse > * { direction: ltr; }
+    .section-with-img .section-img {
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    }
+    .section-with-img .section-img img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      display: block;
+    }
+    .section-with-img .section-text h2 { margin-top: 0; }
+    @media (max-width: 768px) {
+      .section-with-img, .section-with-img.reverse {
+        grid-template-columns: 1fr;
+        direction: ltr;
+      }
+    }
+
+    /* Cards con imagen (como ADVS) */
+    .card-with-img {
+      background: var(--white);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      cursor: pointer;
+    }
+    .card-with-img .card-img-wrap {
+      height: 140px;
+      overflow: hidden;
+    }
+    .card-with-img .card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .card-with-img:hover .card-img-wrap img {
+      transform: scale(1.08);
+    }
+    .card-with-img .card-body { padding: 1.25rem; }
+    .card-with-img h3 { margin: 0 0 0.35rem; }
+    .card-with-img p { margin: 0; font-size: 0.9rem; }
+
+    /* Testimonial con foto */
+    .testimonial .testimonial-photo {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 0.75rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      font-weight: 600;
+      font-size: 1rem;
+      border-radius: 4px;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .btn-primary {
+      background: var(--success-blue);
+      color: var(--white);
+    }
+    .btn-primary:hover {
+      background: var(--success-blue-dark);
+      text-decoration: none;
+      color: var(--white);
+    }
+    .btn-secondary {
+      background: var(--white);
+      color: var(--aggie-blue);
+    }
+    .btn-secondary:hover {
+      background: var(--gray-lighter);
+      color: var(--aggie-blue);
+      text-decoration: none;
+    }
+
+    /* ========== SECTIONS COMMON ========== */
+    section {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+    .section-title {
+      color: var(--blue);
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 0 0 1rem;
+    }
+    .section-subtitle {
+      color: var(--gray-darker);
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+      max-width: 640px;
+    }
+
+    /* ========== DIFFERENTIATORS ========== */
+    .differentiators {
+      background: var(--blue-light);
+      padding: 4.5rem 1.5rem 4rem;
+      text-align: center;
+      max-width: none;
+      width: 100%;
+    }
+    .differentiators .differentiators-inner {
+      max-width: 900px;
+      margin: 0 auto 2.5rem;
+    }
+    .differentiators .section-title {
+      color: var(--aggie-blue);
+      font-size: clamp(2rem, 4.5vw, 3.5rem);
+      font-weight: 700;
+      margin: 0 0 1.25rem;
+      line-height: 1.15;
+    }
+    .differentiators .section-subtitle {
+      font-size: 1.2rem;
+      line-height: 1.65;
+      max-width: 720px;
+      margin: 0 auto 2.5rem;
+      color: var(--gray-darker);
+    }
+    .differentiators-hero-img {
+      width: 100%;
+      max-width: 880px;
+      margin: 0 auto 3rem;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+      overflow: hidden;
+    }
+    .differentiators-hero-img img {
+      width: 100%;
+      height: auto;
+      display: block;
+      vertical-align: middle;
+    }
+    .differentiators-cta {
+      margin-top: 2rem;
+    }
+    .differentiators .cards-wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    .differentiators .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: var(--white);
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .card h3 {
+      color: var(--blue);
+      font-size: 1.15rem;
+      margin: 0 0 0.5rem;
+    }
+    .card p {
+      margin: 0;
+      color: var(--gray-darker);
+      font-size: 0.95rem;
+    }
+    .stat {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--bright-light);
+      margin-bottom: 0.25rem;
+    }
+
+    /* ========== PROGRAMS OVERVIEW ========== */
+    .programs-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .programs-list a {
+      display: block;
+      padding: 0.75rem 1rem;
+      background: var(--gray-lighter);
+      border-radius: 4px;
+      color: var(--blue);
+      font-weight: 500;
+    }
+    .programs-list a:hover {
+      background: var(--blue-light);
+      text-decoration: none;
+    }
+
+    /* ========== COST / TUITION ========== */
+    .cost-section {
+      background: var(--gray-lighter);
+    }
+    .cost-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+    @media (max-width: 700px) {
+      .cost-content { grid-template-columns: 1fr; }
+    }
+    .cost-content p {
+      margin: 0 0 1rem;
+      color: var(--gray-darker);
+    }
+    .cost-cta {
+      margin-top: 1rem;
+    }
+
+    /* ========== HOW ONLINE LEARNING WORKS (cards, mismo estilo que secciones anteriores) ========== */
+    .how-section {
+      background: var(--white);
+      padding: 4.5rem 1.5rem 4rem;
+      text-align: center;
+      max-width: none;
+      width: 100%;
+    }
+    .how-section .how-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .how-section-title {
+      font-size: clamp(2rem, 4.5vw, 3.5rem);
+      font-weight: 700;
+      color: var(--aggie-blue);
+      margin: 0 0 1rem;
+      line-height: 1.15;
+      text-align: center;
+    }
+    .how-section-subtitle {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      max-width: 640px;
+      margin: 0 auto 2.5rem;
+      color: var(--gray-darker);
+      text-align: center;
+    }
+    .how-hero-img {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .how-hero-img img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 0.5rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+    .how-cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      text-align: left;
+    }
+    .how-card {
+      border-radius: 12px;
+      padding: 1.75rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      border-left: 4px solid var(--aggie-blue);
+    }
+    .how-card:nth-child(1) { background: #E1EAF9; border-left-color: var(--aggie-blue); }
+    .how-card:nth-child(2) { background: #D6E4F0; border-left-color: var(--blue); }
+    .how-card:nth-child(3) { background: #E8EDF4; border-left-color: var(--blue-dark); }
+    .how-card:nth-child(4) { background: #DEE5F0; border-left-color: var(--success-blue); }
+    .how-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    }
+    .how-card-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background: var(--success-blue);
+      color: var(--white);
+      border-radius: 50%;
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+    }
+    .how-card-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--aggie-blue);
+      margin: 0 0 0.5rem;
+      line-height: 1.3;
+    }
+    .how-card-text {
+      margin: 0;
+      font-size: 1rem;
+      color: var(--gray-darker);
+      line-height: 1.55;
+    }
+    @media (max-width: 768px) {
+      .how-cards {
+        grid-template-columns: 1fr;
+      }
+      .how-section {
+        padding: 3rem 1.5rem;
+      }
+    }
+
+    /* ========== STUDENT SUCCESS (mismo estilo que secciones anteriores) ========== */
+    .success-section {
+      background: var(--blue-light);
+      padding: 4.5rem 1.5rem 4rem;
+      text-align: center;
+      max-width: none;
+      width: 100%;
+    }
+    .success-section .success-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .success-section-title {
+      font-size: clamp(2rem, 4.5vw, 3.5rem);
+      font-weight: 700;
+      color: var(--aggie-blue);
+      margin: 0 0 1rem;
+      line-height: 1.15;
+      text-align: center;
+    }
+    .success-section-subtitle {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      max-width: 640px;
+      margin: 0 auto 2.5rem;
+      color: var(--gray-darker);
+      text-align: center;
+    }
+    .testimonials-carousel {
+      position: relative;
+      max-width: 920px;
+      margin: 0 auto;
+      min-height: 280px;
+    }
+    .testimonials-wrap {
+      overflow: hidden;
+      padding: 1rem 0 1.5rem;
+    }
+    .testimonials-track {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 1.5rem;
+      transition: transform 0.6s ease;
+    }
+    .testimonials-track .testimonial-slide {
+      flex: 0 0 280px;
+      min-width: 280px;
+    }
+    .testimonials-carousel .testimonial {
+      height: 100%;
+    }
+    .testimonials-prev,
+    .testimonials-next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 2;
+      width: 44px;
+      height: 44px;
+      border: none;
+      background: rgba(255,255,255,0.9);
+      color: var(--aggie-blue);
+      font-size: 1.5rem;
+      cursor: pointer;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+      transition: background 0.2s, box-shadow 0.2s;
+    }
+    .testimonials-prev { left: -1.5rem; }
+    .testimonials-next { right: -1.5rem; }
+    .testimonials-prev:hover,
+    .testimonials-next:hover {
+      background: var(--white);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    }
+    .testimonials-dots {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 1.5rem;
+    }
+    .testimonials-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: none;
+      padding: 0;
+      background: rgba(15, 36, 57, 0.3);
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .testimonials-dot:hover,
+    .testimonials-dot.active {
+      background: var(--aggie-blue);
+    }
+    @media (max-width: 640px) {
+      .testimonials-prev { left: 0.5rem; }
+      .testimonials-next { right: 0.5rem; }
+      .testimonials-prev,
+      .testimonials-next {
+        width: 36px;
+        height: 36px;
+        font-size: 1.2rem;
+      }
+    }
+    .testimonial {
+      background: var(--white);
+      padding: 1.5rem;
+      border-radius: 12px;
+      border-left: 4px solid var(--success-blue);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    .testimonial blockquote {
+      margin: 0 0 1rem;
+      font-style: italic;
+      color: var(--black-light);
+      line-height: 1.55;
+    }
+    .testimonial cite {
+      font-size: 0.9rem;
+      color: var(--gray-dark);
+      font-style: normal;
+    }
+    @media (max-width: 768px) {
+      .success-section {
+        padding: 3rem 1.5rem;
+      }
+    }
+
+    /* ========== CTA STRIP (batacazo final) ========== */
+    .cta-strip {
+      background: linear-gradient(180deg, var(--aggie-blue) 0%, var(--blue-darker) 100%);
+      color: var(--white);
+      text-align: center;
+      padding: 5rem 1.5rem 5.5rem;
+      max-width: none;
+      width: 100%;
+    }
+    .cta-strip-inner {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .cta-strip-title {
+      margin: 0 0 1.25rem;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--white);
+      text-shadow: 0 2px 20px rgba(0,0,0,0.2);
+    }
+    .cta-strip-subtitle {
+      margin: 0 0 2rem;
+      font-size: 1.25rem;
+      line-height: 1.6;
+      opacity: 0.95;
+      color: rgba(255,255,255,0.95);
+    }
+    .cta-strip-btn {
+      font-size: 1.1rem;
+      padding: 1rem 2rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    }
+    .cta-strip-btn:hover {
+      box-shadow: 0 6px 28px rgba(0,0,0,0.35);
+    }
+    @media (max-width: 768px) {
+      .cta-strip {
+        padding: 4rem 1.5rem 4.5rem;
+      }
+    }
+
+    /* ========== FOOTER ========== */
+    .footer {
+      background: var(--aggie-blue);
+      color: var(--white);
+      padding: 3rem 1.5rem 2rem;
+    }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    .footer h4 {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin: 0 0 1rem;
+      color: var(--white);
+    }
+    .footer ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .footer li { margin-bottom: 0.5rem; }
+    .footer a {
+      color: rgba(255,255,255,0.85);
+      font-size: 0.95rem;
+    }
+    .footer a:hover {
+      color: var(--white);
+      text-decoration: none;
+    }
+    .footer-bottom {
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      font-size: 0.9rem;
+      opacity: 0.85;
+    }
+
+    /* ========== MODAL (Request Information) ========== */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0,0,0,0.5);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .modal-overlay.is-open {
+      display: flex;
+    }
+    .modal {
+      background: var(--white);
+      border-radius: 8px;
+      max-width: 480px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      position: relative;
+      box-shadow: 0 16px 48px rgba(0,0,0,0.2);
+    }
+    .modal-header {
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--gray-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .modal-header h3 {
+      margin: 0;
+      color: var(--blue);
+      font-size: 1.25rem;
+    }
+    .modal-close {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      line-height: 1;
+      cursor: pointer;
+      color: var(--gray-dark);
+      padding: 0.25rem;
+    }
+    .modal-close:hover {
+      color: var(--black);
+    }
+    .modal-body {
+      padding: 1.5rem;
+    }
+    .form-group {
+      margin-bottom: 1rem;
+    }
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      color: var(--black-light);
+    }
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 0.5rem 0.75rem;
+      border: 1px solid var(--gray);
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 1rem;
+    }
+    .modal .btn {
+      width: 100%;
+      padding: 0.75rem;
+      margin-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <!-- HEADER (estilo ADVS: top bar + logo block + nav) -->
+  <header class="header">
+    <div class="header-top">
+      <a href="#">☰ Quick Links</a>
+      <a href="#">MyUSU</a>
+      <a href="#">🔍 Search</a>
+    </div>
+    <div class="header-main">
+      <div class="header-logo-block">
+        <div class="logo-usu"><a href="https://www.usu.edu/">Utah State University®</a></div>
+        <div class="logo-unit">
+          <a href="/" class="logo">
+            <img class="logo-mark" src="https://upload.wikimedia.org/wikipedia/en/thumb/b/ba/Utah_State_University_seal.svg/250px-Utah_State_University_seal.svg.png" alt="Utah State University">
+            <span>USU Online</span>
+          </a>
+        </div>
+      </div>
+      <div class="nav-wrap">
+        <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" id="nav-toggle-btn">☰</button>
+        <nav class="nav" id="main-nav" aria-label="Main">
+          <a href="#">Home</a>
+          <div class="nav-item">
+            Online Programs
+            <div class="nav-dropdown">
+              <a href="#programs">Programs &amp; Degrees</a>
+              <a href="#">Bachelor's</a>
+              <a href="#">Master's</a>
+              <a href="#">Certificates</a>
+            </div>
+          </div>
+          <a href="#tuition">Tuition &amp; Aid</a>
+          <div class="nav-item">
+            Student Experience
+            <div class="nav-dropdown">
+              <a href="#how-it-works">How It Works</a>
+              <a href="#">Why USU Online?</a>
+              <a href="#">Reviews</a>
+              <a href="#">Student Services</a>
+            </div>
+          </div>
+          <div class="nav-item">
+            About
+            <div class="nav-dropdown">
+              <a href="#about">About USU Online</a>
+              <a href="#">Rankings &amp; Recognition</a>
+              <a href="#">Contact</a>
+            </div>
+          </div>
+          <a href="#">Contact Us</a>
+          <a href="#">Apply Now</a>
+          <a href="#" class="cta-nav" id="header-rfi" data-open-rfi>📞 Request Information</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO: carousel con las 3 fotos (como página original USU Online) -->
+  <main id="main-content">
+  <section class="hero" id="hero">
+    <div class="hero-carousel">
+      <div class="hero-carousel-track" id="hero-carousel-track">
+        <div class="hero-slide active" data-slide="0">
+          <img src="https://www.usu.edu/ldp/galleries/.private_ldp/a367178/production/master/ad60258b-76bb-428c-9f65-618814b3403b.png" alt="USU Online hero 1" role="presentation">
+        </div>
+        <div class="hero-slide" data-slide="1">
+          <img src="https://www.usu.edu/ldp/galleries/.private_ldp/a367178/production/master/b31a321b-131d-4bc8-baec-bc80d9f90a39.png" alt="USU Online hero 2" role="presentation">
+        </div>
+        <div class="hero-slide" data-slide="2">
+          <img src="https://www.usu.edu/ldp/galleries/.private_ldp/a367178/production/master/3d21b3f0-8777-48ae-8ee5-85f16a4e5bf4.png" alt="USU Online hero 3" role="presentation">
+        </div>
+      </div>
+      <button type="button" class="hero-carousel-prev" id="hero-carousel-prev" aria-label="Previous slide">&lsaquo;</button>
+      <button type="button" class="hero-carousel-next" id="hero-carousel-next" aria-label="Next slide">&rsaquo;</button>
+      <div class="hero-carousel-nav" id="hero-carousel-dots" aria-label="Carousel slides"></div>
+    </div>
+  </section>
+
+  <!-- Segunda sección: título prominente + bloques de estadísticas (como referencia original) -->
+  <section class="intro-section" id="intro-section">
+    <div class="intro-inner">
+      <h1>Achieve More</h1>
+      <p class="tagline">USU Online is Utah’s #1 online school and ranks in the top 10% nationwide—with tuition you can afford and a pace that fits your life.</p>
+    </div>
+    <div class="intro-stats">
+      <div class="intro-stat-block">
+        <div class="stat-icon" aria-hidden="true">📊</div>
+        <div class="stat-number">TOP 10%</div>
+        <div class="stat-label">IN THE NATION</div>
+        <div class="stat-detail">For Online Bachelor's Programs</div>
+        <div class="stat-source">U.S. News and World Report, 2024</div>
+      </div>
+      <div class="intro-stat-block">
+        <div class="stat-icon" aria-hidden="true">🏛️</div>
+        <div class="stat-number">#18</div>
+        <div class="stat-label">PUBLIC UNIVERSITY IN THE NATION</div>
+        <div class="stat-source">Washington Monthly, 2023</div>
+      </div>
+      <div class="intro-stat-block">
+        <div class="stat-icon" aria-hidden="true">🥇</div>
+        <div class="stat-number">#1</div>
+        <div class="stat-label">ONLINE SCHOOL IN UTAH</div>
+        <div class="stat-source">The Best Colleges, 2023</div>
+      </div>
+    </div>
+    <div class="buttons">
+      <a href="#programs" class="btn btn-secondary">Explore Programs</a>
+      <button type="button" class="btn btn-primary" data-open-rfi>📞 Request Information</button>
+    </div>
+    <div class="intro-tuition" id="tuition">
+      <div class="intro-inner">
+        <h1>Tuition &amp; Financial Aid</h1>
+        <p class="tagline">Affordability is a top concern. We offer per-credit pricing with no surprise fees, federal aid eligibility, and scholarships or payment plans for qualified students—so you know what you’ll pay before you commit.</p>
+      </div>
+      <div class="intro-stats">
+        <div class="intro-stat-block">
+          <div class="stat-icon" aria-hidden="true">💰</div>
+          <div class="stat-number">Transparent</div>
+          <div class="stat-label">PER-CREDIT PRICING</div>
+          <div class="stat-detail">No surprise fees—see exact costs for your program upfront.</div>
+        </div>
+        <div class="intro-stat-block">
+          <div class="stat-icon" aria-hidden="true">📋</div>
+          <div class="stat-number">Aid</div>
+          <div class="stat-label">FEDERAL AID &amp; SCHOLARSHIPS</div>
+          <div class="stat-detail">Financial aid, scholarships, and payment plans for qualified students.</div>
+        </div>
+        <div class="intro-stat-block">
+          <div class="stat-icon" aria-hidden="true">🎖️</div>
+          <div class="stat-number">Benefits</div>
+          <div class="stat-label">MILITARY &amp; EMPLOYER</div>
+          <div class="stat-detail">Military and employer benefits may apply—ask about your options.</div>
+        </div>
+      </div>
+      <div class="buttons">
+        <a href="#" class="btn btn-primary">Tuition &amp; Aid Details</a>
+        <button type="button" class="btn btn-secondary" data-open-rfi>📞 Request Information</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 3: Destacados USU — Ingeniería, Educación, Agricultura, Negocios, Investigación -->
+  <section class="highlights-section" id="highlights">
+    <div class="highlights-inner">
+      <h2 class="section-title">What Makes USU Stand Out</h2>
+      <p class="section-subtitle">From engineering and business to education and research—see what sets USU apart.</p>
+      <div class="highlights-cards">
+        <div class="highlights-card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80" alt="Aerospace and engineering research">
+          </div>
+          <div class="card-body">
+            <h3>Engineering</h3>
+            <p>Recognized as a high-level program with a strong focus on space and aerospace research.</p>
+          </div>
+        </div>
+        <div class="highlights-card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&q=80" alt="Education and teaching">
+          </div>
+          <div class="card-body">
+            <h3>Education</h3>
+            <p>The College of Education is considered top notch, preparing leaders for schools and communities.</p>
+          </div>
+        </div>
+        <div class="highlights-card">
+          <div class="card-img-wrap">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn8rGp6ib5UDOnAABjK6dCgIxEtWgkPL3QYA&amp;s" alt="Agriculture and applied systems">
+          </div>
+          <div class="card-body">
+            <h3>Agriculture &amp; Applied Sciences</h3>
+            <p>Agriculture is a fundamental area at USU with great recognition and impact.</p>
+          </div>
+        </div>
+        <div class="highlights-card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&q=80" alt="Jon M. Huntsman School of Business">
+          </div>
+          <div class="card-body">
+            <h3>Business</h3>
+            <p>Strong programs within the Jon M. Huntsman School of Business.</p>
+          </div>
+        </div>
+        <div class="highlights-card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&q=80" alt="Research and innovation">
+          </div>
+          <div class="card-body">
+            <h3>Research</h3>
+            <p>With over $200 million in sponsored awards, USU is a research-driven university—including programs for undergraduate students.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY DIFFERENTIATORS (paper #3) - título grande, subtítulo carnoso, imagen, cards -->
+  <section class="differentiators" id="about">
+    <div class="differentiators-inner">
+      <h2 class="section-title">Why Choose USU Online</h2>
+      <p class="section-subtitle">USU Online is built for proof, not promises. We’re Utah’s #1 online school and rank in the top 10% nationwide for online bachelor’s programs. With over 30 years of experience, transparent costs, and 70+ programs, you get credibility and flexibility that fits your life.</p>
+      <div class="differentiators-hero-img">
+        <img src="careers-costs-duration.webp" alt="Careers, costs, and program duration—key reasons to choose USU Online">
+      </div>
+      <div class="differentiators-cta">
+        <button type="button" class="btn btn-primary" data-open-rfi>📞 Request Information</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW ONLINE LEARNING WORKS - título, subtítulo, cards (mismo estilo que secciones anteriores) -->
+  <section class="how-section" id="how-it-works">
+    <div class="how-inner">
+      <h2 class="how-section-title">How Online Learning Works</h2>
+      <p class="how-section-subtitle">Designed for working professionals—flexibility, format, and support so you can succeed on your terms.</p>
+      <div class="how-cards">
+        <div class="how-card">
+          <span class="how-card-num" aria-hidden="true">1</span>
+          <h3 class="how-card-title">Advance your career without pausing your life</h3>
+          <p class="how-card-text">Earn a degree while continuing to work and support your family.</p>
+        </div>
+        <div class="how-card">
+          <span class="how-card-num" aria-hidden="true">2</span>
+          <h3 class="how-card-title">Learn on your schedule</h3>
+          <p class="how-card-text">Access classes anytime and study at your own pace.</p>
+        </div>
+        <div class="how-card">
+          <span class="how-card-num" aria-hidden="true">3</span>
+          <h3 class="how-card-title">Affordable and efficient</h3>
+          <p class="how-card-text">Save money on commuting, housing, and campus expenses.</p>
+        </div>
+        <div class="how-card">
+          <span class="how-card-num" aria-hidden="true">4</span>
+          <h3 class="how-card-title">Skills that translate directly to the workplace</h3>
+          <p class="how-card-text">Programs designed to help you gain practical skills and advance professionally.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDENT SUCCESS (paper #7) - mismo estilo que secciones anteriores -->
+  <section class="success-section" id="success">
+    <div class="success-inner">
+      <h2 class="success-section-title">Student Success &amp; Career Outcomes</h2>
+      <p class="success-section-subtitle">Real impact—hear from Aggies who advanced their careers with USU Online.</p>
+      <div class="testimonials-carousel">
+        <div class="testimonials-wrap">
+        <div class="testimonials-track" id="testimonials-track">
+          <div class="testimonial-slide" data-slide="0">
+            <div class="testimonial">
+              <img class="testimonial-photo" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=120&amp;h=120&amp;fit=crop" alt="Student testimonial">
+              <blockquote>USU Online let me finish my degree while working full-time. The flexibility was exactly what I needed, and my employer recognized the credential immediately.</blockquote>
+              <cite>— Online graduate, Business</cite>
+            </div>
+          </div>
+          <div class="testimonial-slide" data-slide="1">
+            <div class="testimonial">
+              <img class="testimonial-photo" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=120&amp;h=120&amp;fit=crop" alt="Student testimonial">
+              <blockquote>I was able to advance to a leadership role after completing my master’s. The support from advisors and faculty made a real difference.</blockquote>
+              <cite>— Online graduate, Education</cite>
+            </div>
+          </div>
+          <div class="testimonial-slide" data-slide="2">
+            <div class="testimonial">
+              <img class="testimonial-photo" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=120&amp;h=120&amp;fit=crop" alt="Student testimonial">
+              <blockquote>Affordable tuition and financial aid made it possible. I’m now in a career I love, and the ROI was clear from day one.</blockquote>
+              <cite>— Online graduate, Health</cite>
+            </div>
+          </div>
+          <div class="testimonial-slide" data-slide="3">
+            <div class="testimonial">
+              <img class="testimonial-photo" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&amp;h=120&amp;fit=crop" alt="Student testimonial">
+              <blockquote>The online format let me keep my job and still complete my degree in two years. Advisors were always responsive and the coursework was rigorous.</blockquote>
+              <cite>— Online graduate, Engineering</cite>
+            </div>
+          </div>
+          <div class="testimonial-slide" data-slide="4">
+            <div class="testimonial">
+              <img class="testimonial-photo" src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=120&amp;h=120&amp;fit=crop" alt="Student testimonial">
+              <blockquote>As a parent, I needed a program that worked around my schedule. USU Online delivered—and the degree opened doors I didn’t expect.</blockquote>
+              <cite>— Online graduate, Liberal Arts</cite>
+            </div>
+          </div>
+          <div class="testimonial-slide" data-slide="5">
+            <div class="testimonial">
+              <img class="testimonial-photo" src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=120&amp;h=120&amp;fit=crop" alt="Student testimonial">
+              <blockquote>I compared several online programs. USU stood out for quality, cost, and support. No regrets—I recommend it to anyone considering going back to school.</blockquote>
+              <cite>— Online graduate, Business</cite>
+            </div>
+          </div>
+          <div class="testimonial-slide" data-slide="6">
+            <div class="testimonial">
+              <img class="testimonial-photo" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=120&amp;h=120&amp;fit=crop" alt="Student testimonial">
+              <blockquote>From application to graduation, the process was clear and supportive. The skills I gained translated directly into a promotion at work.</blockquote>
+              <cite>— Online graduate, Education</cite>
+            </div>
+          </div>
+        </div>
+        </div>
+        <button type="button" class="testimonials-prev" id="testimonials-prev" aria-label="Previous testimonial">&lsaquo;</button>
+        <button type="button" class="testimonials-next" id="testimonials-next" aria-label="Next testimonial">&rsaquo;</button>
+        <div class="testimonials-dots" id="testimonials-dots" aria-label="Testimonial slides"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MID-PAGE CTA (paper: RFI again ~halfway) -->
+  <section class="cta-strip">
+    <div class="cta-strip-inner">
+      <h2 class="cta-strip-title">Ready to become your best self?</h2>
+      <p class="cta-strip-subtitle">Join thousands of professionals who have already moved forward with USU Online. Getprogram details, costs, and next steps. 
+      </p>  
+      <p class="cta-strip-subtitle"> The first step is yours.</p>
+      <button type="button" class="btn btn-primary cta-strip-btn" data-open-rfi>📞 Request Information</button>
+    </div>
+  </section>
+
+  </main>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <h4>Get Started</h4>
+          <ul>
+            <li><a href="#programs">Programs &amp; Courses</a></li>
+            <li><a href="#tuition">Tuition &amp; Aid</a></li>
+            <li><a href="#" data-open-rfi>📞 Request Information</a></li>
+            <li><a href="#">Apply</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Student Experience</h4>
+          <ul>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#success">Student Success</a></li>
+            <li><a href="#">Resources &amp; Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>About USU Online</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#">Rankings &amp; Recognition</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Utah State University | Old Main Hill, Logan, UT 84322 | (435) 797-9700</p>
+        <p>Terms of Use · Privacy · Accessibility · Non-Discrimination</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- REQUEST INFORMATION MODAL (paper: modal with X close) -->
+  <div class="modal-overlay" id="rfi-modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modal-title">Request Information</h3>
+        <button type="button" class="modal-close" data-close-rfi aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="rfi-form" action="#" method="post">
+          <div class="form-group">
+            <label for="rfi-first">First name</label>
+            <input type="text" id="rfi-first" name="first" required>
+          </div>
+          <div class="form-group">
+            <label for="rfi-last">Last name</label>
+            <input type="text" id="rfi-last" name="last" required>
+          </div>
+          <div class="form-group">
+            <label for="rfi-email">Email</label>
+            <input type="email" id="rfi-email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="rfi-phone">Phone</label>
+            <input type="tel" id="rfi-phone" name="phone">
+          </div>
+          <div class="form-group">
+            <label for="rfi-program">Program of interest</label>
+            <select id="rfi-program" name="program">
+              <option value="">Select one</option>
+              <option value="business">Business &amp; Management</option>
+              <option value="education">Education</option>
+              <option value="engineering">Engineering &amp; Technology</option>
+              <option value="health">Health &amp; Human Services</option>
+              <option value="other">Other / Not sure yet</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      var modal = document.getElementById('rfi-modal');
+      var navToggle = document.getElementById('nav-toggle-btn');
+      var mainNav = document.getElementById('main-nav');
+      if (navToggle && mainNav) {
+        navToggle.addEventListener('click', function() {
+          var open = mainNav.classList.toggle('is-open');
+          navToggle.setAttribute('aria-expanded', open);
+          navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+          navToggle.textContent = open ? '✕' : '☰';
+        });
+      }
+      function openRfi() {
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeRfi() {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+      document.querySelectorAll('[data-open-rfi]').forEach(function(el) {
+        el.addEventListener('click', function(e) {
+          e.preventDefault();
+          openRfi();
+        });
+      });
+      document.querySelectorAll('[data-close-rfi]').forEach(function(el) {
+        el.addEventListener('click', closeRfi);
+      });
+      modal.addEventListener('click', function(e) {
+        if (e.target === modal) closeRfi();
+      });
+      document.getElementById('rfi-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Thank you. This is a mockup—form not submitted.');
+        closeRfi();
+      });
+    })();
+
+    (function() {
+      var track = document.getElementById('hero-carousel-track');
+      if (!track) return;
+      var slides = track.querySelectorAll('.hero-slide');
+      var dotsContainer = document.getElementById('hero-carousel-dots');
+      var prevBtn = document.getElementById('hero-carousel-prev');
+      var nextBtn = document.getElementById('hero-carousel-next');
+      var total = slides.length;
+      var current = 0;
+      var autoplayInterval;
+
+      function goToSlide(index) {
+        current = (index + total) % total;
+        slides.forEach(function(s, i) { s.classList.toggle('active', i === current); });
+        if (dotsContainer) {
+          var dots = dotsContainer.querySelectorAll('.hero-carousel-dot');
+          dots.forEach(function(d, i) { d.classList.toggle('active', i === current); });
+        }
+      }
+
+      for (var i = 0; i < total; i++) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'hero-carousel-dot' + (i === 0 ? ' active' : '');
+        dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+        dot.addEventListener('click', function(idx) { return function() { goToSlide(idx); }; }(i));
+        dotsContainer.appendChild(dot);
+      }
+
+      if (prevBtn) prevBtn.addEventListener('click', function() { goToSlide(current - 1); });
+      if (nextBtn) nextBtn.addEventListener('click', function() { goToSlide(current + 1); });
+
+      function autoplay() {
+        autoplayInterval = setInterval(function() { goToSlide(current + 1); }, 5000);
+      }
+      autoplay();
+      track.addEventListener('mouseenter', function() { clearInterval(autoplayInterval); });
+      track.addEventListener('mouseleave', autoplay);
+    })();
+
+    (function() {
+      var track = document.getElementById('testimonials-track');
+      if (!track) return;
+      var dotsContainer = document.getElementById('testimonials-dots');
+      var prevBtn = document.getElementById('testimonials-prev');
+      var nextBtn = document.getElementById('testimonials-next');
+      var cardWidth = 280;
+      var gap = 24;
+      var step = cardWidth + gap;
+      var numPositions = 5;
+      var maxOffset = step * numPositions;
+      var offset = 0;
+
+      function setActiveDot() {
+        var idx = offset === 0 ? 0 : Math.floor(offset / step) % numPositions;
+        var dots = dotsContainer ? dotsContainer.querySelectorAll('.testimonials-dot') : [];
+        dots.forEach(function(d, i) { d.classList.toggle('active', i === idx); });
+      }
+      function applyTransform() {
+        track.style.transform = 'translateX(-' + offset + 'px)';
+      }
+
+      if (dotsContainer) {
+        for (var i = 0; i < numPositions; i++) {
+          var dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'testimonials-dot' + (i === 0 ? ' active' : '');
+          dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+          (function(idx) {
+            dot.addEventListener('click', function() {
+              offset = idx * step;
+              track.style.transition = 'transform 0.6s ease';
+              applyTransform();
+              setActiveDot();
+            });
+          })(i);
+          dotsContainer.appendChild(dot);
+        }
+      }
+      setActiveDot();
+      track.style.transition = 'transform 0.6s ease';
+
+      function goNext() {
+        offset += step;
+        if (offset >= maxOffset) {
+          track.style.transition = 'none';
+          offset = 0;
+          track.style.transform = 'translateX(0)';
+          track.offsetHeight;
+          track.style.transition = 'transform 0.6s ease';
+        } else {
+          applyTransform();
+        }
+        setActiveDot();
+      }
+      function goPrev() {
+        if (offset <= 0) {
+          offset = (numPositions - 1) * step;
+          track.style.transition = 'none';
+          applyTransform();
+          track.offsetHeight;
+          track.style.transition = 'transform 0.6s ease';
+        } else {
+          offset -= step;
+          applyTransform();
+        }
+        setActiveDot();
+      }
+
+      if (prevBtn) prevBtn.addEventListener('click', goPrev);
+      if (nextBtn) nextBtn.addEventListener('click', goNext);
+
+      var autoplayInterval = setInterval(goNext, 4000);
+      track.addEventListener('mouseenter', function() { clearInterval(autoplayInterval); });
+      track.addEventListener('mouseleave', function() { autoplayInterval = setInterval(goNext, 4000); });
+    })();
+
+    (function() {
+      var headerRfi = document.getElementById('header-rfi');
+      var hero = document.getElementById('hero');
+      if (!headerRfi || !hero) return;
+      function updateRfiVisibility() {
+        var heroMid = hero.offsetTop + hero.offsetHeight / 2;
+        headerRfi.classList.toggle('cta-nav-hidden', window.scrollY > heroMid);
+      }
+      window.addEventListener('scroll', updateRfiVisibility, { passive: true });
+      updateRfiVisibility();
+    })();
+  </script>
+</body>
+</html>
